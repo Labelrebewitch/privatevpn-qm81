@@ -1,4 +1,4 @@
-
+Get the ultimate PrivateVPN extension with custom PrivateVPN Extension | WireGuard-support + simultaneous-connections. Featuring WireGuard-support and simultaneous-connections,
 
 
 
